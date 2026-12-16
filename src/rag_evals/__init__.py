@@ -1,2 +1,9 @@
+from pathlib import Path
+
+from rag_evals.load import load_documents
+
+
 def main() -> None:
-    print("Hello from rag-evals!")
+    documents = load_documents(Path("data"))
+    for name, text in documents:
+        print(f"{name}: {len(text)} characters")
