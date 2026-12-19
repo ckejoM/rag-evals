@@ -5,7 +5,7 @@ from rag_evals.load import load_documents
 from rag_evals.embed import load_model
 from rag_evals.store import store_chunks
 from rag_evals.retrieve import retrieve
-from rag_evals.generate import generate, build_prompt
+from rag_evals.generate import format_citations, generate, build_prompt
 
 def main() -> None:
     documents = load_documents(Path("data"))
@@ -41,3 +41,4 @@ def main() -> None:
         for _text, metadata, distance in hits:
             print(f"  {metadata['source']} #{metadata['index']} distance={distance:.3f}")
         print(generate(build_prompt(question, hits)))
+        print(format_citations(hits))

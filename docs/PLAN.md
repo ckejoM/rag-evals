@@ -32,7 +32,7 @@ Quiz:
 
 Learning: the prompt is built from retrieved chunks; the model should cite them and say when the answer is not in the context.
 
-- [ ] `feat: answer a question from retrieved chunks`
+- [x] `feat: answer a question from retrieved chunks`
 - [ ] `feat: include citations in the answer`
 - [ ] M2 quiz, then tag `v0.3.0`
 

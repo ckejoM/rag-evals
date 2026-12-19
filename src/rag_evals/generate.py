@@ -22,3 +22,10 @@ def build_prompt(question: str, hits: list[tuple[str, dict, float]]) -> str:
         f"Context:\n{context}\n\n"
         f"Question: {question}\n"
     )
+
+def format_citations(hits: list[tuple[str, dict, float]]) -> str:
+    labels = [
+        f"{metadata['source']} #{metadata['index']}"
+        for _text, metadata, _distance in hits
+    ]
+    return "Sources: " + ", ".join(labels)
