@@ -18,9 +18,9 @@ Learning method: the mentor shows small code pieces and explains them, Jovan typ
 
 Learning: an embedding is a vector, similarity search, top-k.
 
-- [ ] `feat: embed chunks and store them in Chroma`
-- [ ] `feat: retrieve top-k chunks for a question`
-- [ ] Exercise: print retrieved chunks for two questions, one the docs can answer and one they cannot
+- [x] `feat: embed chunks and store them in Chroma`
+- [x] `feat: retrieve top-k chunks for a question`
+- [x] Exercise: print retrieved chunks for two questions, one the docs can answer and one they cannot
 - [ ] M1 quiz, then tag `v0.2.0`
 
 Quiz:

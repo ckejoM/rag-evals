@@ -4,6 +4,7 @@ from rag_evals.chunk import Chunk, chunk_document
 from rag_evals.load import load_documents
 from rag_evals.embed import load_model
 from rag_evals.store import store_chunks
+from rag_evals.retrieve import retrieve
 
 def main() -> None:
     documents = load_documents(Path("data"))
@@ -16,4 +17,15 @@ def main() -> None:
     texts = [chunk.text for chunk in all_chunks]
     vectors = model.encode(texts)
     collection = store_chunks(all_chunks, vectors)
-    print(f"Stored: {collection.count()} chunks")
+
+    questions = [
+        "How do tools work?",
+        "What is the best recipe for pizza?",
+    ]
+    for question in questions:
+        hits = retrieve(collection, model, question, k=3)
+        print(f"\nQuestion: {question}")
+        for text, metadata, distance in hits:
+            preview = text[:120].replace("\n", " ")
+            print(f"{metadata['source']} #{metadata['index']} distance={distance:.3f}")
+            print(preview)
