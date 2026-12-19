@@ -5,6 +5,7 @@ from rag_evals.load import load_documents
 from rag_evals.embed import load_model
 from rag_evals.store import store_chunks
 from rag_evals.retrieve import retrieve
+from rag_evals.generate import generate, build_prompt
 
 def main() -> None:
     documents = load_documents(Path("data"))
@@ -18,6 +19,18 @@ def main() -> None:
     vectors = model.encode(texts)
     collection = store_chunks(all_chunks, vectors)
 
+    # questions = [
+    #     "How do tools work?",
+    #     "What is the best recipe for pizza?",
+    # ]
+    # for question in questions:
+    #     hits = retrieve(collection, model, question, k=3)
+    #     print(f"\nQuestion: {question}")
+    #     for text, metadata, distance in hits:
+    #         preview = text[:120].replace("\n", " ")
+    #         print(f"{metadata['source']} #{metadata['index']} distance={distance:.3f}")
+    #         print(preview)
+
     questions = [
         "How do tools work?",
         "What is the best recipe for pizza?",
@@ -25,7 +38,6 @@ def main() -> None:
     for question in questions:
         hits = retrieve(collection, model, question, k=3)
         print(f"\nQuestion: {question}")
-        for text, metadata, distance in hits:
-            preview = text[:120].replace("\n", " ")
-            print(f"{metadata['source']} #{metadata['index']} distance={distance:.3f}")
-            print(preview)
+        for _text, metadata, distance in hits:
+            print(f"  {metadata['source']} #{metadata['index']} distance={distance:.3f}")
+        print(generate(build_prompt(question, hits)))

@@ -21,7 +21,7 @@ Learning: an embedding is a vector, similarity search, top-k.
 - [x] `feat: embed chunks and store them in Chroma`
 - [x] `feat: retrieve top-k chunks for a question`
 - [x] Exercise: print retrieved chunks for two questions, one the docs can answer and one they cannot
-- [ ] M1 quiz, then tag `v0.2.0`
+- [x] M1 quiz, then tag `v0.2.0`
 
 Quiz:
 
