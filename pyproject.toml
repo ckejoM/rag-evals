@@ -7,7 +7,10 @@ authors = [
     { name = "ckejoM", email = "webstethic@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "chromadb>=1.5.9",
+    "sentence-transformers>=6.3.0",
+]
 
 [project.scripts]
 rag-evals = "rag_evals:main"
