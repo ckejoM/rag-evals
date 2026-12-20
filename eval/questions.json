@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Which request does a client send to discover the tools a server exposes?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "Which request does a client send to invoke a tool?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "Why should a human be able to deny a tool invocation?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "How can a server keep state across tool calls when MCP has no protocol-level session?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "What is the difference between a protocol error and a tool execution error?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "What does the listChanged capability mean for tools?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "Why should servers return tools in a deterministic order?",
+    "expected_source": "tools.md"
+  },
+  {
+    "question": "What kind of data can a server share through MCP resources?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "How is each MCP resource uniquely identified?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "Which request does a client send to read the contents of a resource?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "What are resource templates used for?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "What do resource annotations such as audience and priority tell a client?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "Which error code should a server return when the requested resource does not exist?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "When should a server use the https URI scheme for a resource?",
+    "expected_source": "resources.md"
+  },
+  {
+    "question": "Who is expected to decide when an MCP prompt is used?",
+    "expected_source": "prompts.md"
+  },
+  {
+    "question": "Which request does a client send to list available prompts?",
+    "expected_source": "prompts.md"
+  },
+  {
+    "question": "Which request does a client send to retrieve one specific prompt?",
+    "expected_source": "prompts.md"
+  },
+  {
+    "question": "How can prompts be offered to the user in the interface?",
+    "expected_source": "prompts.md"
+  },
+  {
+    "question": "Which error code is used for an invalid prompt name?",
+    "expected_source": "prompts.md"
+  },
+  {
+    "question": "Why must prompt inputs and outputs be validated?",
+    "expected_source": "prompts.md"
+  }
+]
