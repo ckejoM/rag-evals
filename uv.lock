@@ -2284,6 +2284,7 @@ source = { editable = "." }
 dependencies = [
     { name = "chromadb" },
     { name = "ollama" },
+    { name = "opentelemetry-sdk" },
     { name = "sentence-transformers" },
 ]
 
@@ -2291,6 +2292,7 @@ dependencies = [
 requires-dist = [
     { name = "chromadb", specifier = ">=1.5.9" },
     { name = "ollama", specifier = ">=0.6.5" },
+    { name = "opentelemetry-sdk", specifier = ">=1.46.2" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
 ]
 

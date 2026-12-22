@@ -10,6 +10,7 @@ requires-python = ">=3.13"
 dependencies = [
     "chromadb>=1.5.9",
     "ollama>=0.6.5",
+    "opentelemetry-sdk>=1.46.2",
     "sentence-transformers>=6.3.0",
 ]
 
