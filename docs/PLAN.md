@@ -47,7 +47,7 @@ Learning: a golden set, recall@k, MRR. Evaluation before tuning.
 
 - [x] `test: add retrieval eval set`
 - [x] `feat: report recall@k and MRR`
-- [ ] `docs: compare two chunk sizes`
+- [x] `docs: compare two chunk sizes`
 - [ ] M3 quiz, then tag `v0.4.0`
 
 Quiz:
