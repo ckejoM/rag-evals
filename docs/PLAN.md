@@ -61,7 +61,7 @@ Learning: a trace shows where time went and which chunks were used.
 
 - [x] `feat: trace retrieval and generation`
 - [x] `test: cover chunking and retrieval metrics`
-- [ ] `docs: add README with eval results`
+- [x] `docs: add README with eval results`
 - [ ] M4 quiz, then tag `v1.0.0`
 
 Quiz:
